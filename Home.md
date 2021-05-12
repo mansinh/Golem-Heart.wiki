@@ -24,8 +24,11 @@ Survive as long as you can from waves of enemies coming from all directions by d
 Your surroundings are littered with automatons from a long-forgotten war that swallowed the ancient world. 
 
 Archers: Fast moving long ranged units that come in large numbers 
+
 Tanks: Slow long ranged units that shoot hard hitting missiles with high defense
+
 Piranhas: Fast moving melee units that charge at the player in large numbers
+
 Colossi: Melee units that hit hard and have high defense 
 
 
