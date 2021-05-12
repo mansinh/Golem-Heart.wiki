@@ -53,7 +53,7 @@ Electric shield: surrounds the fortress with electricity that damages incoming e
 
 Armour upgrade: increases the amount of damage the fortress can take
 
-Legs upgrade: increases moving speed in all directions
+Movement upgrade: increases moving speed in all directions
 
 Superweapon upgrade: reduces cooldown for superweapon
 
