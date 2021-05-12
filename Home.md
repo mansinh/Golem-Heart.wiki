@@ -1,6 +1,5 @@
 
 ***
-
 # **Summary**
 
 Nalbina is a mobile survival bullet hell shooter where you control a moving fortified city in a world of ruin. Defend against swarms of ancient war machines and strengthen your fortress with their remains. 
@@ -16,7 +15,6 @@ In Captain Forever the player pilots a ship that can be built up by parts of fal
 Magic Survival is a one-handed survival bullet hell where you control an experimental magic weapon (homunculus) defending against an ever-increasing swarm of mutant spirits. You can upgrade your homunculus and learn new magic spells with artifacts found in the world, by destroying spirits and by collecting mana orbs. Spells are aimed and fired automatically.
  
 ***
-
 # Features
 
 ## Bullet Hell Survival Action
@@ -66,17 +64,13 @@ Projectile upgrade: Increases strength of turret projectiles
 Shield upgrade: increases shield strength
 
 ***
-
 # Assets
 
 ***
-
 # Flowchart
 
 ***
-
 # Wireframe
 
 ***
-
 # Schedule
