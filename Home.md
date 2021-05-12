@@ -1,4 +1,4 @@
-# **Welcome**
+# **Summary**
 
 Nalbina is a mobile survival bullet hell shooter where you control a moving fortified city in a world of ruin. Defend against swarms of ancient war machines and strengthen your fortress with their remains. 
 
