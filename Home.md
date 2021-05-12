@@ -72,7 +72,7 @@ Shield upgrade: increases shield strength
 # Flowchart
 ![game flowchart](https://github.com/mansinh/Nalbina/blob/main/flowchart.png)
 ***
-# Wireframe
+# Wireframes
 
 ***
 # Schedule
