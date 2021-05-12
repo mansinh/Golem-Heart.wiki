@@ -29,8 +29,7 @@ Colossi: Melee units that hit hard and have high defense
 
 ## Upgrades
 
-The fortress can defend itself from enemies with weapons and shields. These can be found in ruins and the parts of fallen enemies.
-They can then be attached to different locations of the fortress. 
+The fortress can be upgraded with parts found in ruins and fallen enemies. These can be attached to different locations of the fortress, however there is a limited space available and the player will need to consider which parts to keep and where to put them.
 
 ### Weapons
 
