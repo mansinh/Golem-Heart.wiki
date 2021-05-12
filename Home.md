@@ -2,7 +2,7 @@
 ***
 # **Summary**
 
-Nalbina is a mobile survival bullet hell shooter where you control a moving fortified city in a world of ruin. Defend against swarms of automatons from a long-forgotten war that swallowed the ancient world while using their parts to strengthen your fortress. 
+Nalbina is a mobile survival bullet hell shooter where you control a moving fortified city in a world of ruin. Defend against swarms of ancient war machines and use their parts to strengthen your fortress. 
 
 ## Gameplay Inspiration
 ### Lovers in a Dangerous Spacetime
