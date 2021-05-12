@@ -4,8 +4,6 @@
 
 Nalbina is a mobile survival bullet hell shooter where you control a moving fortified city in a world of ruin. Defend against swarms of automatons from a long-forgotten war that swallowed the ancient world while using their parts to strengthen your fortress. 
 
- and strengthen your fortress with their remains. 
-
 ## Gameplay Inspiration
 ### Lovers in a Dangerous Spacetime
 Lovers in a Dangerous Spacetime is a 1-4 player couch co-op shooter where you control a space ship to rescue kidnapped bunnies. Each player moves between battle stations which include super weapons, turrets, shields and the steering wheel within the ship. The ship is upgradable with gems found on the map and rewards from rescued bunnies. In 1 player the player is accompanied by an AI that can be directed to man battle stations.
