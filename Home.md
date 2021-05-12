@@ -35,10 +35,13 @@ They can then be attached to different locations of the fortress.
 ### Weapons
 
 Turrets: automatically shoots at the closest enemy to itself within range with unlimited use.
+
 Superweapon: large scale weapons that destroy any enemies it hits. Includes a large energy beam that fires straight ahead and a pulse that destroys all surrounding enemies within range. 
+
 Melee: short ranged weapons that deal greater damage. Includes grinders, blades and rams.
 
 ### Shields
+
 Energy shield: protects an area around the shield generator from enemy fire but lets enemies pass. Can only take so much damage until it needs to be recharged.
 
 Moveable shield: projects an energy shield that can be moved by the player 
@@ -46,11 +49,17 @@ Moveable shield: projects an energy shield that can be moved by the player
 Electric shield: surrounds the fortress with electricity that damages incoming enemies but lets enemy fire pass
 
 ### Powerups
+
 Armour upgrade: increases the amount of damage the fortress can take
+
 Legs upgrade: increases moving speed in all directions
+
 Superweapon upgrade: reduces cooldown for superweapon
+
 Turret upgrade: Increases the rate of fire of turrets
+
 Projectile upgrade: Increases strength of turret projectiles
+
 Shield upgrade: increases shield strength
 
 
