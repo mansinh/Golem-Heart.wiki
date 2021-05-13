@@ -15,6 +15,7 @@ In Captain Forever the player pilots a ship that can be built up by parts of fal
 
 ### Magic Survival
 ![game flowchart](https://github.com/mansinh/Nalbina/blob/main/MagicSurvival.png)
+
 Magic Survival is a one-handed survival bullet hell where you control an experimental magic weapon (homunculus) defending against an ever-increasing swarm of mutant spirits. You can upgrade your homunculus and learn new magic spells with artifacts found in the world, by destroying spirits and by collecting mana orbs. Spells are aimed and fired automatically.
  
 ***
