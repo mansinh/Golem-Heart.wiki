@@ -22,18 +22,7 @@ Magic Survival is a one-handed survival bullet hell where you control an experim
 # Features
 
 ## Bullet Hell Survival Action
-Survive as long as you can from waves of enemies coming from all directions by dodging barrages of enemy attacks. You control the movement, shields and superweapon of the fortress while your citizens man the turrets. 
-
-## Enemies
-
-Archers: Fast moving long ranged units that come in large numbers 
-
-Tanks: Slow long ranged units that shoot hard hitting missiles with high defense
-
-Piranhas: Fast moving melee units that charge at the player in large numbers
-
-Colossi: Melee units that hit hard and have high defense 
-
+Survive as long as you can from waves of enemies coming from all directions by dodging barrages of enemy attacks. You control the movement, shields and superweapon of the fortress while your citizens man the turrets, cannons and make repairs (regenerate health). 
 
 ## Parts
 
@@ -41,11 +30,13 @@ The fortress can be upgraded with parts found in ruins and fallen enemies. These
 
 ### Weapons
 
-Turrets: automatically shoots at the closest enemy to itself within range with unlimited use.
+Turrets: automatically shoots light projectiles at the closest enemy to itself within range with rapid fire rate. 
+
+Cannons: automatically shoots heavy projectiles at the closest enemy to itself within range with slow fire rate.
 
 Superweapon: large scale weapons that destroy any enemies it hits. Includes a large energy beam that fires straight ahead and a pulse that destroys all surrounding enemies within range. 
 
-Melee: short ranged weapons that deal greater damage. Includes grinders, blades and rams.
+Grinders: short ranged weapons that deal greater damage. Bypasses energy shields.
 
 ### Shields
 
@@ -63,20 +54,69 @@ Movement upgrade: increases moving speed in all directions
 
 Superweapon upgrade: reduces cooldown for superweapon
 
-Turret upgrade: Increases the rate of fire of turrets
+Turret/Cannon upgrade: Increases the rate of fire of turrets/cannons
 
-Projectile upgrade: Increases strength of turret projectiles
+Projectile upgrade: Increases strength of turret/cannon projectiles
 
 Shield upgrade: increases shield strength
+
+## Enemies
+
+Archers: Fast moving long ranged units that come in large numbers (drops movement/projectile upgrades, turrets)
+
+Tanks: Slow long ranged units that shoot hard hitting missiles with high defense (drops projectile/cannon/shield upgrades, cannons, shields)
+
+Piranhas: Fast moving short ranged units that charge at the player in large numbers (drops movement upgrades, grinders)
+
+Colossi: Short ranged units that hit hard and have high defense (drops armour/shield upgrades, grinders, shields)
+
+
 
 ***
 # Assets
 
-| Column 1 Header | Column 2 Header | Column 3 Header |
-| --------------- | --------------- | --------------- |
-| Row 1 Column 1 | Row 1 Column 2 | Row 1 Column 3 |
-| Row 2 Column 1 | Row 2 Column 2 | Row 2 Column 3 |
-| Row 3 Column 1 | Row 3 Column 2 | Row 3 Column 3 |
+## UI
+* Main Title
+* Buttons
+* Health Bar
+* Touchscreen Joystick for movement and direction
+* Cooldown meter/button for superweapon 
+* Timer to show current playtime
+
+## 3D Assets and Effects
+
+* Core fortress
+* Fortress legs
+* Turret
+* Cannon
+* Superweapon
+* Grinders
+* Energy shield
+* Electric shield
+
+* Light projectile 
+* Heavy projectile
+
+* Light long ranged enemy (archer) 
+* Light short ranged enemy (piranha)
+* Heavy long ranged enemy (tank)
+* Heavy short ranged enemy (colossi) 
+
+* Ground
+* Ruins
+* Dust clouds
+* Explosion
+
+## Sound
+
+* Turret fire sound
+* Cannon fire sound
+* Grinder attack sound
+* Energy shield hit sound
+* Electric shield hit sound
+* Explosion sound
+* Button selected sound
+
 
 ***
 # Flowchart
