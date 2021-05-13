@@ -36,7 +36,7 @@ Cannons: automatically shoots heavy projectiles at the closest enemy to itself w
 
 Superweapon: large scale weapons that destroy any enemies it hits. Includes a large energy beam that fires straight ahead and a pulse that destroys all surrounding enemies within range. 
 
-Grinders: short ranged weapons that deal greater damage. Bypasses energy shields.
+Grinders: short ranged weapons that deal heavy damage. Bypasses energy shields.
 
 ### Shields
 
