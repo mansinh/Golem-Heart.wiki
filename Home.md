@@ -62,13 +62,13 @@ Shield upgrade: increases shield strength
 
 ## Enemies
 
-Archers: Fast moving long ranged units that come in large numbers (drops movement/projectile upgrades, turrets)
+Archers: Fast moving long ranged units that swarm around the player in large numbers (drops movement/projectile upgrades, turrets)
 
-Tanks: Slow long ranged units that shoot hard hitting missiles with high defense (drops projectile/cannon/shield upgrades, cannons, shields)
+Tanks: Slow long ranged units that shoot hard hitting missiles from afar with high defense (drops projectile/cannon/shield upgrades, cannons, shields)
 
 Piranhas: Fast moving short ranged units that charge at the player in large numbers (drops movement upgrades, grinders)
 
-Colossi: Short ranged units that hit hard and have high defense (drops armour/shield upgrades, grinders, shields)
+Colossi: Short ranged units that hit hard and have high defense. Behaves like a bull. (drops armour/shield upgrades, grinders, shields). 
 
 
 
