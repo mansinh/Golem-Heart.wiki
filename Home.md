@@ -124,16 +124,22 @@ Colossi: Short ranged units that hit hard and have high defense. Behaves like a 
 ***
 # Wireframes
 
+## Main Menu
 ![Main Menu](https://github.com/mansinh/Nalbina/blob/main/Wireframe_Title.png)
 
+## HUD
 ![HUD](https://github.com/mansinh/Nalbina/blob/main/Wireframe_HUD.png)
 
+## Build Menu
 ![Build Menu](https://github.com/mansinh/Nalbina/blob/main/Wireframe_BuildMenu.png)
 
+## Pause Menu
 ![Pause Menu](https://github.com/mansinh/Nalbina/blob/main/Wireframe_PauseScreen.png)
 
+## Game Over 
 ![Game Over](https://github.com/mansinh/Nalbina/blob/main/Wireframe_GameOver.png)
 
+## Records
 ![Record Board](https://github.com/mansinh/Nalbina/blob/main/Wireframe_RecordBoard.png)
 
 
