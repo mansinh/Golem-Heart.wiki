@@ -9,6 +9,7 @@ Nalbina is a mobile survival bullet hell shooter where you control a moving fort
 Lovers in a Dangerous Spacetime is a 1-4 player couch co-op shooter where you control a space ship to rescue kidnapped bunnies. Each player moves between battle stations which include super weapons, turrets, shields and the steering wheel within the ship. The ship is upgradable with gems found on the map and rewards from rescued bunnies. In 1 player the player is accompanied by an AI that can be directed to man battle stations.
 
 ### Captain Forever
+![game flowchart](https://github.com/mansinh/Nalbina/blob/main/CaptainForever.png)
 In Captain Forever the player pilots a ship that can be built up by parts of fallen enemy ships around a core module. Parts include turrets, shields and boosters and can be individually destroyed. The game is a roguelike with 10 stages, each time facing stronger and more numerous enemies. 
 
 ### Magic Survival
