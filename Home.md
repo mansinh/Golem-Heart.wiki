@@ -6,15 +6,15 @@ Nalbina is a mobile survival bullet hell shooter where you control a moving fort
 
 ## Gameplay Inspiration
 ### Lovers in a Dangerous Spacetime
-![game flowchart](https://github.com/mansinh/Nalbina/blob/main/DangerousSpacetime.png)
+![Dangerous Spacetime](https://github.com/mansinh/Nalbina/blob/main/DangerousSpacetime.png)
 Lovers in a Dangerous Spacetime is a 1-4 player couch co-op shooter where you control a space ship to rescue kidnapped bunnies. Each player moves between battle stations which include super weapons, turrets, shields and the steering wheel within the ship. The ship is upgradable with gems found on the map and rewards from rescued bunnies. In 1 player the player is accompanied by an AI that can be directed to man battle stations.
 
 ### Captain Forever
-![game flowchart](https://github.com/mansinh/Nalbina/blob/main/CaptainForever.png)
+![Captain Forever](https://github.com/mansinh/Nalbina/blob/main/CaptainForever.png)
 In Captain Forever the player pilots a ship that can be built up by parts of fallen enemy ships around a core module. Parts include turrets, shields and boosters and can be individually destroyed. The game is a roguelike with 10 stages, each time facing stronger and more numerous enemies. 
 
 ### Magic Survival
-![game flowchart](https://github.com/mansinh/Nalbina/blob/main/MagicSurvival.png)
+![Magic Survival](https://github.com/mansinh/Nalbina/blob/main/MagicSurvival.png)
 
 Magic Survival is a one-handed survival bullet hell where you control an experimental magic weapon (homunculus) defending against an ever-increasing swarm of mutant spirits. You can upgrade your homunculus and learn new magic spells with artifacts found in the world, by destroying spirits and by collecting mana orbs. Spells are aimed and fired automatically.
  
@@ -124,17 +124,17 @@ Colossi: Short ranged units that hit hard and have high defense. Behaves like a 
 ***
 # Wireframes
 
-!(https://github.com/mansinh/Nalbina/blob/main/Wireframe_Title.png)
+![Main Menu](https://github.com/mansinh/Nalbina/blob/main/Wireframe_Title.png)
 
-!(https://github.com/mansinh/Nalbina/blob/main/Wireframe_HUD.png)
+![HUD](https://github.com/mansinh/Nalbina/blob/main/Wireframe_HUD.png)
 
-!(https://github.com/mansinh/Nalbina/blob/main/Wireframe_BuildMenu.png)
+![Build Menu](https://github.com/mansinh/Nalbina/blob/main/Wireframe_BuildMenu.png)
 
-!(https://github.com/mansinh/Nalbina/blob/main/Wireframe_PauseScreen.png)
+![Pause Menu](https://github.com/mansinh/Nalbina/blob/main/Wireframe_PauseScreen.png)
 
-!(https://github.com/mansinh/Nalbina/blob/main/Wireframe_GameOver.png)
+![Game Over](https://github.com/mansinh/Nalbina/blob/main/Wireframe_GameOver.png)
 
-!(https://github.com/mansinh/Nalbina/blob/main/Wireframe_RecordBoard.png)
+![Record Board](https://github.com/mansinh/Nalbina/blob/main/Wireframe_RecordBoard.png)
 
 
 
