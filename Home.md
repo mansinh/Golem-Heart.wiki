@@ -29,7 +29,7 @@ Golem Archer: automatically shoots light projectiles at the closest enemy to its
 
 Golem Mage: automatically shoots heavy explosive projectiles at the closest enemy to itself within range with slow fire rate.
 
-Golem Knight: melee units with high defense. Bypasses energy shields.
+Golem Tank: melee units with high defence. Bypasses energy shields.
 
 Golem Sentinel: projects an energy shield that protects an area around it from enemy fire but lets enemies pass. The shield can only take so much damage until it needs to be recharged.
 
