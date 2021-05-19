@@ -2,12 +2,9 @@
 ***
 # **Summary**
 
-Nalbina is a mobile survival bullet hell shooter where you control a moving fortified city in a world of ruin. Defend against swarms of ancient war machines and use their parts to strengthen your fortress. 
+Golem War is a mobile survival bullet hell shooter where you are a golem that can repair, convert and command other golems. Defeat swarms of enemy golems and turn them into your army. 
 
 ## Gameplay Inspiration
-### Lovers in a Dangerous Spacetime
-![Dangerous Spacetime](https://github.com/mansinh/Nalbina/blob/main/DangerousSpacetime.png)
-Lovers in a Dangerous Spacetime is a 1-4 player couch co-op shooter where you control a space ship to rescue kidnapped bunnies. Each player moves between battle stations which include super weapons, turrets, shields and the steering wheel within the ship. The ship is upgradable with gems found on the map and rewards from rescued bunnies. In 1 player the player is accompanied by an AI that can be directed to man battle stations.
 
 ### Captain Forever
 ![Captain Forever](https://github.com/mansinh/Nalbina/blob/main/CaptainForever.png)
@@ -22,54 +19,19 @@ Magic Survival is a one-handed survival bullet hell where you control an experim
 # Features
 
 ## Bullet Hell Survival Action
-Survive as long as you can from waves of enemies coming from all directions by dodging barrages of enemy attacks. You control the movement, shields and superweapon of the fortress while your citizens man the turrets, cannons and make repairs (regenerate health). 
+Survive as long as you can from waves of enemies coming from all directions by dodging barrages of enemy attacks. You control the movement and formation of your army of golems while individual golems attack automatically while staying in formation. 
 
-## Parts
+## Golem units
 
-The fortress can be upgraded with parts found in ruins and fallen enemies. These can be attached to different locations of the fortress, however there is a limited space available and the player will need to consider which parts to keep and where to put them.
+The deactivated or defeated golems can be repaired and converted to your side and golem can be individually destroyed. These can be arranged in formation, however there is a limited space available and the player will need to consider which golems to keep and where to put them. The game ends when the command unit is destroyed.
 
-### Weapons
+Golem Archer: automatically shoots light projectiles at the closest enemy to itself within range with rapid fire rate. 
 
-Turrets: automatically shoots light projectiles at the closest enemy to itself within range with rapid fire rate. 
+Golem Mage: automatically shoots heavy explosive projectiles at the closest enemy to itself within range with slow fire rate.
 
-Cannons: automatically shoots heavy projectiles at the closest enemy to itself within range with slow fire rate.
+Golem Knight: melee units with high defense. Bypasses energy shields.
 
-Superweapon: large scale weapons that destroy any enemies it hits. Includes a large energy beam that fires straight ahead and a pulse that destroys all surrounding enemies within range. 
-
-Grinders: short ranged weapons that deal heavy damage. Bypasses energy shields.
-
-### Shields
-
-Energy shield: protects an area around the shield generator from enemy fire but lets enemies pass. Can only take so much damage until it needs to be recharged.
-
-Moveable shield: projects an energy shield that can be moved by the player 
-
-Electric shield: surrounds the fortress with electricity that damages incoming enemies but lets enemy fire pass
-
-### Powerups
-
-Armour upgrade: increases the amount of damage the fortress can take
-
-Movement upgrade: increases moving speed in all directions
-
-Superweapon upgrade: reduces cooldown for superweapon
-
-Turret/Cannon upgrade: Increases the rate of fire of turrets/cannons
-
-Projectile upgrade: Increases strength of turret/cannon projectiles
-
-Shield upgrade: increases shield strength
-
-## Enemies
-
-Drones: Fast moving long ranged units that swarm around the player in large numbers (drops movement/projectile upgrades, turrets)
-
-Tanks: Slow long ranged units that shoot hard hitting missiles from afar with high defense (drops projectile/cannon/shield upgrades, cannons, shields)
-
-Piranhas: Fast moving short ranged units that charge at the player in large numbers (drops movement upgrades, grinders)
-
-Colossi: Short ranged units that hit hard and have high defense. Behaves like a bull. (drops armour/shield upgrades, grinders, shields). 
-
+Golem Sentinel: projects an energy shield that protects an area around it from enemy fire but lets enemies pass. The shield can only take so much damage until it needs to be recharged.
 
 
 ***
@@ -80,27 +42,18 @@ Colossi: Short ranged units that hit hard and have high defense. Behaves like a 
 * Buttons
 * Health Bar
 * Touchscreen Joystick for movement and direction
-* Cooldown meter/button for superweapon 
 * Timer to show current playtime
 
 ## 3D Assets and Effects
 
-* Core fortress
-* Fortress legs
-* Turret
-* Cannon
-* Superweapon
-* Grinders
-* Energy shield
-* Electric shield
+* Command unit
+* Golem archer
+* Golem mage
+* Golem Knight
+* Golem sentinel
 
 * Light projectile 
 * Heavy projectile
-
-* Light long ranged enemy (drones) 
-* Light short ranged enemy (piranha)
-* Heavy long ranged enemy (tank)
-* Heavy short ranged enemy (colossi) 
 
 * Ground
 * Ruins
@@ -109,11 +62,10 @@ Colossi: Short ranged units that hit hard and have high defense. Behaves like a 
 
 ## Sound
 
-* Turret fire sound
-* Cannon fire sound
-* Grinder attack sound
+* archer fire sound
+* mage fire sound
+* knight attack sound
 * Energy shield hit sound
-* Electric shield hit sound
 * Explosion sound
 * Button selected sound
 
