@@ -33,6 +33,9 @@ Golem Knight: melee units with high defense. Bypasses energy shields.
 
 Golem Sentinel: projects an energy shield that protects an area around it from enemy fire but lets enemies pass. The shield can only take so much damage until it needs to be recharged.
 
+## Future features
+
+Gain points by defeating enemies or collect on the field. When enough points are accumulated the player can choose from a 3 random upgrades to units. These upgrades can include increased firepower, armour, movement speed, special attacks etc.
 
 ***
 # Assets
