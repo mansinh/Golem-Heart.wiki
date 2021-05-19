@@ -62,7 +62,7 @@ Shield upgrade: increases shield strength
 
 ## Enemies
 
-Archers: Fast moving long ranged units that swarm around the player in large numbers (drops movement/projectile upgrades, turrets)
+Drones: Fast moving long ranged units that swarm around the player in large numbers (drops movement/projectile upgrades, turrets)
 
 Tanks: Slow long ranged units that shoot hard hitting missiles from afar with high defense (drops projectile/cannon/shield upgrades, cannons, shields)
 
@@ -97,7 +97,7 @@ Colossi: Short ranged units that hit hard and have high defense. Behaves like a 
 * Light projectile 
 * Heavy projectile
 
-* Light long ranged enemy (archer) 
+* Light long ranged enemy (drones) 
 * Light short ranged enemy (piranha)
 * Heavy long ranged enemy (tank)
 * Heavy short ranged enemy (colossi) 
