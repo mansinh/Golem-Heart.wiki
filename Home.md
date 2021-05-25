@@ -28,7 +28,7 @@ Survive as long as you can from waves of enemies coming from all directions by d
 
 ## Repair and Convert Enemy Golems
 
-Remnants of fallen golems can be repaired and converted to your side with your repair spell. These converted golems will automatically attack any enemy golems in range while staying in formation.
+Remnants of fallen golems can be repaired and converted to your side with your repair spell. The player will need to hold the repair spell button on the screen while it charges. Once it is charged it will be cast when the player lets go of the button. Converted golems will automatically attack any enemy golems in range while doing their best to stay in formation relative to the players position and facing direction.
 
 ## Golem Formation
 
