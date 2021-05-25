@@ -5,8 +5,9 @@
 Golem War is a mobile survival bullet hell shooter where you are a golem that can repair, convert and command other golems. Defeat swarms of enemy golems and turn them into your army. 
 
 ## Gameplay Inspiration
-![Right Click to Necromance](https://github.com/mansinh/Nalbina/blob/main/RightClickToNecromance.jpeg)
+
 ### Right Click to Necromance
+![Right Click to Necromance](https://github.com/mansinh/Nalbina/blob/main/RightClickToNecromance.jpg)
 You are a necromancer that can resurrect dead enemy units to use in your own army. Unit types includes soldiers (basic melee), wizards (long ranged) and trolls (high defence, high attack). As your army grows you take on larger and stronger enemy armies.
 
 ### Captain Forever
