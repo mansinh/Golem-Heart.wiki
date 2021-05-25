@@ -22,20 +22,22 @@ Magic Survival is a one-handed survival bullet hell where you control an experim
 ***
 # Features
 
-## Bullet Hell Survival Action
+## Core Mechanic: Bullet Hell Survival Action
 
 Survive as long as you can from waves of enemies coming from all directions by dodging barrages of enemy attacks. On the field you control the command unit's movement, its facing direction and the activation of your repair spell. The game ends when the command unit is destroyed.
 
-## Repair and Convert Enemy Golems
+## Secondary Mechanics
+
+### Repair and Convert Enemy Golems
 
 Remnants of fallen golems can be repaired and converted to your side with your repair spell. The player will need to hold the repair spell button on the screen while it charges. Once it is charged it will be cast when the player lets go of the button. Converted golems will automatically attack any enemy golems in range while doing their best to stay in formation relative to the players position and facing direction.
 
-## Golem Formation
+### Golem Formation
 
 Converted golems can be arranged in formation however there is limited space available within the effective area of your repair spell area and the player will need to consider which golems to keep. Where to put them in the formation will affect your defensive and offensive capabilities. 
 
 
-## Golem Types
+### Golem Types
 
 Golem Shooter: automatically shoots light projectiles at the closest enemy to itself within range with a rapid fire rate. 
 
