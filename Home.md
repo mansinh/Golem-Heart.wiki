@@ -23,23 +23,27 @@ Magic Survival is a one-handed survival bullet hell where you control an experim
 # Features
 
 ## Bullet Hell Survival Action
-Survive as long as you can from waves of enemies coming from all directions by dodging barrages of enemy attacks. You control the movement and formation of your army of golems while individual golems attack automatically while staying in formation. 
+Survive as long as you can from waves of enemies coming from all directions by dodging barrages of enemy attacks. On the field you control the command unit's movement, its facing direction and the activation of your repair spell. The game ends when the command unit is destroyed.
 
-## Golem units
+## Repair and Convert Enemy Golems
+Remnants of fallen golems can be repaired and converted to your side with your repair spell. These converted golems will automatically attack any enemy golems in range while staying in formation.
 
-The deactivated or defeated golems can be repaired and converted to your side and golem can be individually destroyed. These can be arranged in formation, however there is a limited space available and the player will need to consider which golems to keep and where to put them. The game ends when the command unit is destroyed.
+## Golem Formation
+Converted golems can be arranged in formation however there is limited space available within the effective area of your repair spell area and the player will need to consider which golems to keep. Where to put them in the formation will affect your defensive and offensive capabilities. 
 
-Golem Archer: automatically shoots light projectiles at the closest enemy to itself within range with rapid fire rate. 
+Golem Shooter: automatically shoots light projectiles at the closest enemy to itself within range with a rapid fire rate. 
 
-Golem Mage: automatically shoots heavy explosive projectiles at the closest enemy to itself within range with slow fire rate.
+Golem Mage: automatically shoots heavy explosive projectiles at the closest enemy to itself within range with a slow fire rate.
 
-Golem Warrior: melee units with high defence. Bypasses energy shields.
+Golem Soldier: melee units with high defence. Bypasses energy shields.
 
 Golem Sentinel: projects an energy shield that protects an area around it from enemy fire but lets enemies pass. The shield can only take so much damage until it needs to be recharged.
 
 ## Future features
 
-Gain points by defeating enemies or collect on the field. When enough points are accumulated the player can choose from a 3 random upgrades to units. These upgrades can include increased firepower, armour, movement speed, special attacks etc.
+Gain points by defeating enemies or by collecting items on the field. When enough points are accumulated the player can choose from 3 random upgrades. These upgrades can include increased firepower, armour, movement speed, special attacks etc.
+
+An attack spell with a long cool down time that fires a giant beam of energy in the direction the command unit faces. This will wipe out any golems in its path leaving no remnants behind. This includes converted units to so to use this the player should leave a gap in their formation for the spell. This however will leave the command unit vulnerable to attacks that get through this gap. 
 
 ***
 # Assets
@@ -54,24 +58,22 @@ Gain points by defeating enemies or collect on the field. When enough points are
 ## 3D Assets and Effects
 
 * Command unit
-* Golem archer
+* Golem shooter
 * Golem mage
-* Golem Knight
+* Golem soldier
 * Golem sentinel
 
 * Light projectile 
 * Heavy projectile
 
 * Ground
-* Ruins
-* Dust clouds
 * Explosion
 
-## Sound
+## Sounds
 
-* archer fire sound
+* shooter fire sound
 * mage fire sound
-* knight attack sound
+* soldier attack sound
 * Energy shield hit sound
 * Explosion sound
 * Button selected sound
