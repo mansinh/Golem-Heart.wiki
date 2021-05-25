@@ -2,7 +2,7 @@
 ***
 # **Summary**
 
-Golem War is a mobile survival bullet hell shooter where you are a golem that can repair, convert and command other golems. Defeat swarms of enemy golems and turn them into your army. 
+Golem Battle is a mobile survival bullet hell shooter where you are a golem that can repair, convert and command other golems. Defeat swarms of enemy golems and turn them into your army. The setting is a desolate battlefield in a world ravaged by an ancient magitek war.
 
 ## Gameplay Inspiration
 
