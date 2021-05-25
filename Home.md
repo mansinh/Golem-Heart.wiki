@@ -113,3 +113,5 @@ An attack spell with a long cool down time that fires a giant beam of energy in 
 
 ***
 # Schedule
+
+![Schedule](https://github.com/mansinh/Nalbina/blob/main/Schedule.png)
