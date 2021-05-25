@@ -5,10 +5,13 @@
 Golem War is a mobile survival bullet hell shooter where you are a golem that can repair, convert and command other golems. Defeat swarms of enemy golems and turn them into your army. 
 
 ## Gameplay Inspiration
+![Right Click to Necromance](https://github.com/mansinh/Nalbina/blob/main/RightClickToNecromance.jpeg)
+### Right Click to Necromance
+You are a necromancer that can resurrect dead enemy units to use in your own army. Unit types includes soldiers (basic melee), wizards (long ranged) and trolls (high defence, high attack). As your army grows you take on larger and stronger enemy armies.
 
 ### Captain Forever
 ![Captain Forever](https://github.com/mansinh/Nalbina/blob/main/CaptainForever.png)
-In Captain Forever the player pilots a ship that can be built up by parts of fallen enemy ships around a core module. Parts include turrets, shields and boosters and can be individually destroyed. The game is a roguelike with 10 stages, each time facing stronger and more numerous enemies. 
+You pilot a ship that can be built up by parts of fallen enemy ships around a core module. Parts include turrets, shields and boosters and can be individually destroyed. The game is a roguelike with 10 stages, each time facing stronger and more numerous enemies. 
 
 ### Magic Survival
 ![Magic Survival](https://github.com/mansinh/Nalbina/blob/main/MagicSurvival.png)
