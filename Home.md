@@ -41,17 +41,21 @@ Converted golems can be arranged in formation however there is limited space ava
 
 Golem Shooter: automatically shoots light projectiles at the closest enemy to itself within range with a rapid fire rate. 
 
-Golem Mage: automatically shoots heavy explosive projectiles at the closest enemy to itself within range with a slow fire rate.
-
 Golem Soldier: melee units with high defence. Bypasses energy shields.
 
-Golem Sentinel: projects an energy shield that protects an area around it from enemy fire but lets enemies pass. The shield can only take so much damage until it needs to be recharged.
+Golem Sentinel: projects an energy shield that protects an area around it from enemy fire but lets enemies pass. 
+
 
 ## Future features
 
 Gain points by defeating enemies or by collecting items on the field. When enough points are accumulated the player can choose from 3 random upgrades. These upgrades can include increased firepower, armour, movement speed, special attacks etc.
 
 An attack spell with a long cool down time that fires a giant beam of energy in the direction the command unit faces. This will wipe out any golems in its path leaving no remnants behind. This includes converted units to so to use this the player should leave a gap in their formation for the spell. This however will leave the command unit vulnerable to attacks that get through this gap. 
+
+Extra units
+
+Golem Mage: automatically shoots heavy explosive projectiles at the closest enemy to itself within range with a slow fire rate.
+Golem Colossus: giant melee units with high defence and attacks with stun and knockback.
 
 ***
 # Assets
