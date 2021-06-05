@@ -5,13 +5,13 @@ levels up by defeating enemies and or picking up items scattered in the world.
 	can choose one of 3-4 after every lv up.
 	
 Common
-		Revive Cooldown
-		Health
-		Scraps Drop Rate
-		Movement Speed	
+Revive Cooldown
+Health
+Scraps Drop Rate
+Movement Speed	
 		
-	Uncommon:
-		Regeneration		(has a max)
+Uncommon:
+Regeneration		(has a max)
 Revive circle Size	(has a max)
 Unit Maximum		(has a max)
 Leftover Corpse	(has a max)
