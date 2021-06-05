@@ -3,6 +3,7 @@
 
 # Ranged - Wood
 ![Ranged Golem](https://github.com/mansinh/Nalbina/blob/main/ranged.png)
+
 base stats:
 Attack speed: 1 per 1.5 seconds
 Dmg: 3
