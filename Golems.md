@@ -93,10 +93,10 @@ Dmg: 2
 HP: 70
 Def: 20
 
-### Tier 0
+## Tier 0
 has a lot of health and defense, however can only attack enemies on contact
 
-### Tier 1 - first merge
+## Tier 1 - first merge
 Wide as a Mountain:
 Size + 1, health and def increased
 (base HP + 50, base def + 15)
