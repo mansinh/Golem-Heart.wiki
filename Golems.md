@@ -1,5 +1,5 @@
 # Heart - Crystal
-![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/heart_front.png)
+![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/heart_front.png | height="256") 
 
 # Ranged - Wood
 ![Ranged Golem](https://github.com/mansinh/Nalbina/blob/main/ranged.png)
