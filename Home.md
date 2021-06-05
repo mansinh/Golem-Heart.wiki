@@ -39,9 +39,9 @@ Converted golems can be arranged in a grid based formation within command range.
 
 ### Golem Types
 
-Ranged (Wood): automatically shoots light projectiles at the closest enemy to itself within range with a rapid fire rate. 
+Ranged (Wood): automatically shoots light projectiles at the closest enemy to itself within range with a rapid fire rate. Has low defense.
 
-Melee (Clay): fast melee units with high defense. Bypasses energy shields.
+Melee (Clay): basic melee units with average stats. Bypasses energy shields.
 
 Defender (Stone): slow melee units with very high defense and health. 
 
