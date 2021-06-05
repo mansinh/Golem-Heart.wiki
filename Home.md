@@ -45,7 +45,7 @@ Melee (Clay): basic melee units with average stats. Bypasses energy shields.
 
 Defender (Stone): slow melee units with very high defense and health. 
 
-Mage (Metal): long ranged units that deal area of effect attacks
+Mage (Metal): mid-long ranged units that deal electrical area of effect attacks
 
 Sentinel: projects an energy shield that protects an area around it from enemy fire but lets enemies pass. 
 
