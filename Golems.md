@@ -184,4 +184,32 @@ Greatly increased AOE and Shortens the Period in between damage
 # Mage - Metal
 ![Mage Golem](https://github.com/mansinh/Nalbina/blob/main/mage.png)
 
+base stats:
+		Attack speed: 1 per 1,5 seconds
+		Dmg: 5
+		HP: 50
+		Def: 30
+
+	## Tier 0
+		Does not attack, however only requires 2 for first merge
+	## Tier 1 - first merge
+		Shocking:
+gains attack-range of Ranged units.
+on hitting the enemy, projectile chains to nearby enemies. 
+does that 7 amount of times.
+			
+		Energy Field:
+gains an AOE around the unit that periodically deals damage to Enemy units inside it
+	## Tier 2 - second merge
+	if Shocking:
+		Aftershock:
+Increases Amount of chains and chains have a 20% chance to split and hit two targets.
+(chains + 3)
+
+	if Energy Field:
+		Field of Influence:
+			Greatly increased AOE and Shortens the Period in between damage
+			(base attack speed = 1 per 1 second)
+
+
 # Sentinel
