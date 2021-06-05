@@ -4,7 +4,7 @@
 levels up by defeating enemies and or picking up items scattered in the world.
 	can choose one of 3-4 after every lv up.
 	
-### Common:
+## Common:
 
 Revive Cooldown
 
@@ -15,7 +15,7 @@ Scraps Drop Rate
 Movement Speed	
 
 		
-### Uncommon:
+## Uncommon:
 
 Regeneration		(has a max)
 
@@ -26,9 +26,9 @@ Unit Maximum		(has a max)
 Leftover Corpse	(has a max)
 
 
-### Skills: (new skill at each 5th lv-up)
+## Skills: (new skill at each 5th lv-up)
 	
-### Leftover Spoils:
+## Leftover Spoils:
 Chance to gain double the scraps when killing enemies inside Field of Influence
 
 
@@ -41,10 +41,10 @@ Dmg: 3
 HP: 20
 Def: 20
 
-### Tier 0
+## Tier 0
 Periodically shoots a projectile at an enemy, low health and def
 
-### Tier 1 - first merge
+## Tier 1 - first merge
 Pierce:
 Bullets now Pierce one unit.
 Quickfire:
@@ -58,7 +58,7 @@ Keeps Attack speed but increases projectile count
 Bullets per cycle stays the same whichever you go for.
 however both decrease bullet dmg by 10 - 20%
 
-### Tier 2 - second merge
+## Tier 2 - second merge
 If ‘Quickfire’:
 Rapid Fire:
 Further increased Attack Speed
@@ -70,7 +70,7 @@ Shoots two Sets of projectiles, and projectile + 2
 (5 projectiles and then offsets the next projectile by 5 degree)
 Or any upgrade not yet taken from tier 1
 
-### Tier 3 - Final Merge
+## Tier 3 - Final Merge
 if -‘Quickfire’ AND ‘Pierce’- or ‘Rapid fire’:
 Channeled Light:
 Periodically Fires a laser which pierces all units
@@ -124,7 +124,7 @@ increased Knockback, briefly stuns enemies
 
 Or any upgrade not yet taken from tier 1
 
-### Tier 3 - Final Merge
+## Tier 3 - Final Merge
 if ‘Wide as a Mountain’ and ‘Regrowth’:
 Grove:
 Gains a small AOE which slowly heals allies
@@ -170,10 +170,10 @@ Dmg: 5
 HP: 50
 Def: 30
 
-### Tier 0
+## Tier 0
 Does not attack, however only requires 2 for first merge
 
-### Tier 1 - first merge
+## Tier 1 - first merge
 
 Shocking:
 gains attack-range of Ranged units.
@@ -183,7 +183,7 @@ does that 7 amount of times.
 Energy Field:
 gains an AOE around the unit that periodically deals damage to Enemy units inside it
 
-### Tier 2 - second merge
+## Tier 2 - second merge
 if Shocking:
 Aftershock:
 Increases Amount of chains and chains have a 20% chance to split and hit two targets.
