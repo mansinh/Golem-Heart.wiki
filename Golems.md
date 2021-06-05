@@ -160,6 +160,9 @@ Def: 30
 ![Melee Golem](https://github.com/mansinh/Nalbina/blob/main/melee.png)
 
 # Bomb - Lava
+![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/bomb.png) 
+Grows a shell of lava and rock over time. Attacks by charging into enemy formations and casting off its shell in an explosion that does heavy damage and stun to surrounding enemies. 
+ 
 
 # Mage - Metal
 ![Mage Golem](https://github.com/mansinh/Nalbina/blob/main/mage.png)
