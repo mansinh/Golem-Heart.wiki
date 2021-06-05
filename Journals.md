@@ -6,6 +6,8 @@
 * Second, documented how to give Golems Skills and the skill tree for each separate type of Golem
 * Worked out the Rough Wireframe for the skill tree and how the skills work once activated/chosen
 
+![Skill tree blueprints ](https://github.com/mansinh/Nalbina/blob/main/skill_tree_blueprints.png) 
+
 ## Week 2
 ## Week 3
 ## Week 4
