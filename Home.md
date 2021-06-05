@@ -2,7 +2,7 @@
 ***
 # **Summary**
 
-Golem Battle is a mobile survival bullet hell shooter where you are a golem that can repair, convert and command other golems. Defeat swarms of enemy golems and turn them into your army. The setting is a desolate battlefield in a world ravaged by an ancient magitek war.
+Golem Battle is a mobile survival bullet hell shooter where you are a crystal heart golem that can repair, convert and command other golems. Defeat swarms of enemy golems and turn them into your army. The setting is a desolate battlefield in a world ravaged by an ancient magitek war.
 
 ## Gameplay Inspiration
 
@@ -30,11 +30,11 @@ Survive as long as you can from waves of enemies coming from all directions by d
 
 ### Repair and Convert Enemy Golems
 
-Remnants of fallen golems can be repaired and converted to your side with your repair spell. The player will need to hold the repair spell button on the screen while it charges. Once it is charged it will be cast when the player lets go of the button. Converted golems will automatically attack any enemy golems in range while doing their best to stay in formation relative to the players position and facing direction.
+Intact fallen golems can be repaired and converted to your side with your repair spell. The player will need to hold the repair spell button on the screen while it charges. Once it is charged it will be cast within your command range. Converted golems will automatically attack any enemy golems in range while doing their best to stay in formation.
 
 ### Golem Formation
 
-Converted golems can be arranged in formation within a grid. There is limited space available within the your command area and the player will need to consider which golems to keep. Where to put them in the formation will affect your defensive and offensive capabilities. Enemies also arrange themselves in formation and you will have to adapt your formation to counter theirs.
+Converted golems can be arranged in a grid based formation within command range. There is limited space available within the your command area and the player will need to consider which golems to keep. Where to put them in the formation will affect your defensive and offensive capabilities. Enemies also arrange themselves in formation and you will have to adapt your formation to counter theirs.
 
 
 ### Golem Types
