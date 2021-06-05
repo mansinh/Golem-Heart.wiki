@@ -1,6 +1,26 @@
 # Heart - Crystal
 ![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/heart_front.png) 
 
+levels up by defeating enemies and or picking up items scattered in the world.
+	can choose one of 3-4 after every lv up.
+	
+Common
+		Revive Cooldown
+		Health
+		Scraps Drop Rate
+		Movement Speed	
+		
+	Uncommon:
+		Regeneration		(has a max)
+Revive circle Size	(has a max)
+Unit Maximum		(has a max)
+Leftover Corpse	(has a max)
+
+Skills: (new skill at each 5th lv-up)
+	Leftover Spoils:
+Chance to gain double the scraps when killing enemies inside Field of Influence
+
+
 # Ranged - Wood
 ![Ranged Golem](https://github.com/mansinh/Nalbina/blob/main/ranged.png)
 
