@@ -1,5 +1,8 @@
-# Ranged - Wood
+# Heart - Crystal
 
+
+# Ranged - Wood
+![Ranged Golem](https://github.com/mansinh/Nalbina/blob/main/ranged.png)
 base stats:
 Attack speed: 1 per 1.5 seconds
 Dmg: 3
@@ -49,14 +52,8 @@ Fires one Wide projectile which pieces all units but becomes Weaker as it travel
 
 Or any upgrade not yet taken from tier 1 or 2
 
-
-# Melee - Clay
-
-# Bomb - Lava
-
-# Mage - Metal
-
 # Defender - Stone
+![Defender Golem](https://github.com/mansinh/Nalbina/blob/main/defender.png)
 
 base stats:
 Attack speed: (0.3 after contact) from there 1 per 2 seconds
@@ -146,3 +143,13 @@ if Energy Field:
 Field of Influence:
 Greatly increased AOE and Shortens the Period in between damage
 (base attack speed = 1 per 1 second)
+
+# Melee - Clay
+![Melee Golem](https://github.com/mansinh/Nalbina/blob/main/melee.png)
+
+# Bomb - Lava
+
+# Mage - Metal
+![Mage Golem](https://github.com/mansinh/Nalbina/blob/main/mage.png)
+
+# Sentinel
