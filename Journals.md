@@ -1,6 +1,11 @@
 # Nae
 
 ## Week 1
+
+* Been focusing on the Style direction for the golems in that case, what they do and what type they are
+* Second, documented how to give Golems Skills and the skill tree for each separate type of Golem
+* Worked out the Rough Wireframe for the skill tree and how the skills work once activated/chosen
+
 ## Week 2
 ## Week 3
 ## Week 4
