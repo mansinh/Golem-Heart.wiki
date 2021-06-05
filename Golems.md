@@ -1,4 +1,4 @@
-##Ranged - Wood
+## Ranged - Wood
 
 base stats:
 Attack speed: 1 per 1.5 seconds
@@ -6,10 +6,10 @@ Dmg: 3
 HP: 20
 Def: 20
 
-#Tier 0
+# Tier 0
 Periodically shoots a projectile at an enemy, low health and def
 
-#Tier 1 - first merge
+# Tier 1 - first merge
 Pierce:
 Bullets now Pierce one unit.
 Quickfire:
@@ -23,8 +23,7 @@ Keeps Attack speed but increases projectile count
 Bullets per cycle stays the same whichever you go for.
 however both decrease bullet dmg by 10 - 20%
 
-#Tier 2 - second merge
-
+# Tier 2 - second merge
 If ‘Quickfire’:
 RapidFire:
 Further increased AttackSpeed
@@ -36,7 +35,7 @@ Shoots two Sets of projectiles, and projectile + 2
 (5 projectiles and then offsets the next projectile by 5 degree)
 Or any upgrade not yet taken from tier 1
 
-#Tier 3 - Final Merge
+# Tier 3 - Final Merge
 if -‘Quickfire’ AND ‘Pierce’- or ‘Rapid fire’:
 Channeled Light:
 Periodically Fires a laser which pierces all units
@@ -51,9 +50,9 @@ Fires one Wide projectile which pieces all units but becomes Weaker as it travel
 Or any upgrade not yet taken from tier 1 or 2
 
 
-##Melee - Clay
+## Melee - Clay
 
-##Defender - Stone
+## Defender - Stone
 
 base stats:
 Attack speed: (0.3 after contact) from there 1 per 2 seconds
@@ -67,11 +66,11 @@ has a lot of health and defense, however can only attack enemies on contact
 #Tier 1 - first merge
 Wide as a Mountain:
 Size + 1, health and def increased
-(base Hp + 50, base def + 15)
+(base HP + 50, base def + 15)
 
 Trembling weight:
 
-Attackrange slightly increased, now knockbacks enemies.
+Attack range slightly increased, now knockbacks enemies.
 (base dmg + 2)
 
 Regrowth:
@@ -82,7 +81,7 @@ If ‘Wide as a Mountain’:
 
 Chunky
 Further increased Health and Def
-(base hp + 60, base def + 15)
+(base hP + 60, base def + 15)
 
 if ‘Trembling Weight’:
 Lasting Impression
@@ -92,7 +91,7 @@ increased Knockback, briefly stuns enemies
 
 Or any upgrade not yet taken from tier 1
 
-#Tier 3 - Final Merge
+# Tier 3 - Final Merge
 if ‘Wide as a Mountain’ and ‘Regrowth’:
 Grove:
 Gains a small AOE which slowly heals allies
@@ -100,7 +99,7 @@ Gains a small AOE which slowly heals allies
 if ‘Chunky’:
 Massive:
 Size + 2, further increases health and def
-(Hp + 60, def + 10)
+(HP + 60, def + 10)
 
 if -‘Trembling Weight’ AND ‘Wide as a Mountain’- or ‘Lasting Impression’:
 Earthquake:
@@ -114,7 +113,7 @@ Regenerates a fixed amount of Health when hitting enemies
 (5 per enemy hit)
 
 Or any upgrade not yet taken from tier 1 or 2
-Aoe Range (Mage) - Metal
+AOE Range (Mage) - Metal
 
 base stats:
 Attack speed: 1 per 1,5 seconds
@@ -122,10 +121,10 @@ Dmg: 5
 HP: 50
 Def: 30
 
-#Tier 0
+# Tier 0
 Does not attack, however only requires 2 for first merge
 
-#Tier 1 - first merge
+# Tier 1 - first merge
 Shocking:
 gains attack-range of Ranged units.
 on hitting the enemy, projectile chains to nearby enemies.
@@ -133,7 +132,7 @@ does that 7 amount of times.
 Energy Field:
 gains an AOE around the unit that periodically deals damage to Enemy units inside it
 
-#Tier 2 - second merge
+# Tier 2 - second merge
 if Shocking:
 Aftershock:
 Increases Amount of chains and chains have a 20% chance to split and hit two targets.
