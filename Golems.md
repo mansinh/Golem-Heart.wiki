@@ -25,8 +25,8 @@ however both decrease bullet dmg by 10 - 20%
 
 ### Tier 2 - second merge
 If ‘Quickfire’:
-RapidFire:
-Further increased AttackSpeed
+Rapid Fire:
+Further increased Attack Speed
 (3 base per 1 second)
 
 if ‘Spread fire’:
@@ -51,6 +51,10 @@ Or any upgrade not yet taken from tier 1 or 2
 
 
 # Melee - Clay
+
+# Bomb - Lava
+
+# Mage - Metal
 
 # Defender - Stone
 
