@@ -1,4 +1,4 @@
-## Ranged - Wood
+# Ranged - Wood
 
 base stats:
 Attack speed: 1 per 1.5 seconds
@@ -6,10 +6,10 @@ Dmg: 3
 HP: 20
 Def: 20
 
-# Tier 0
+### Tier 0
 Periodically shoots a projectile at an enemy, low health and def
 
-# Tier 1 - first merge
+### Tier 1 - first merge
 Pierce:
 Bullets now Pierce one unit.
 Quickfire:
@@ -23,7 +23,7 @@ Keeps Attack speed but increases projectile count
 Bullets per cycle stays the same whichever you go for.
 however both decrease bullet dmg by 10 - 20%
 
-# Tier 2 - second merge
+### Tier 2 - second merge
 If ‘Quickfire’:
 RapidFire:
 Further increased AttackSpeed
@@ -35,7 +35,7 @@ Shoots two Sets of projectiles, and projectile + 2
 (5 projectiles and then offsets the next projectile by 5 degree)
 Or any upgrade not yet taken from tier 1
 
-# Tier 3 - Final Merge
+### Tier 3 - Final Merge
 if -‘Quickfire’ AND ‘Pierce’- or ‘Rapid fire’:
 Channeled Light:
 Periodically Fires a laser which pierces all units
@@ -50,9 +50,9 @@ Fires one Wide projectile which pieces all units but becomes Weaker as it travel
 Or any upgrade not yet taken from tier 1 or 2
 
 
-## Melee - Clay
+# Melee - Clay
 
-## Defender - Stone
+# Defender - Stone
 
 base stats:
 Attack speed: (0.3 after contact) from there 1 per 2 seconds
@@ -60,10 +60,10 @@ Dmg: 2
 HP: 70
 Def: 20
 
-#Tier 0
+### Tier 0
 has a lot of health and defense, however can only attack enemies on contact
 
-#Tier 1 - first merge
+### Tier 1 - first merge
 Wide as a Mountain:
 Size + 1, health and def increased
 (base HP + 50, base def + 15)
@@ -91,7 +91,7 @@ increased Knockback, briefly stuns enemies
 
 Or any upgrade not yet taken from tier 1
 
-# Tier 3 - Final Merge
+### Tier 3 - Final Merge
 if ‘Wide as a Mountain’ and ‘Regrowth’:
 Grove:
 Gains a small AOE which slowly heals allies
@@ -121,10 +121,10 @@ Dmg: 5
 HP: 50
 Def: 30
 
-# Tier 0
+### Tier 0
 Does not attack, however only requires 2 for first merge
 
-# Tier 1 - first merge
+### Tier 1 - first merge
 Shocking:
 gains attack-range of Ranged units.
 on hitting the enemy, projectile chains to nearby enemies.
@@ -132,7 +132,7 @@ does that 7 amount of times.
 Energy Field:
 gains an AOE around the unit that periodically deals damage to Enemy units inside it
 
-# Tier 2 - second merge
+### Tier 2 - second merge
 if Shocking:
 Aftershock:
 Increases Amount of chains and chains have a 20% chance to split and hit two targets.
