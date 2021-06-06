@@ -42,10 +42,10 @@ levels up by defeating enemies and or picking up items scattered in the world.
 ![Ranged Golem](https://github.com/mansinh/Nalbina/blob/main/ranged.png)
 
 base stats:
-Attack speed: 1 per 1.5 seconds 
-Dmg: 3 
-HP: 20 
-Def: 20 
+* Attack speed: 1 per 1.5 seconds 
+* Dmg: 3 
+* HP: 20 
+* Def: 20 
 
 ### Tier 0
 * Periodically shoots a projectile at an enemy, low health and def
@@ -97,10 +97,10 @@ Or any upgrade not yet taken from tier 1 or 2
 ![Defender Golem](https://github.com/mansinh/Nalbina/blob/main/defender.png)
 
 base stats:
-Attack speed: (0.3 after contact) from there 1 per 2 seconds
-Dmg: 2
-HP: 70
-Def: 20
+* Attack speed: (0.3 after contact) from there 1 per 2 seconds
+* Dmg: 2
+* HP: 70
+* Def: 20
 
 ### Tier 0
 * has a lot of health and defense, however can only attack enemies on contact
@@ -168,10 +168,10 @@ AOE Range (Mage) - Metal
 ![Melee Golem](https://github.com/mansinh/Nalbina/blob/main/melee.png)
 
 base stats:
-Attack speed: 1 per 1,5 seconds
-Dmg: 3
-HP: 40
-Def: 20
+* Attack speed: 1 per 1,5 seconds
+* Dmg: 3
+* HP: 40
+* Def: 20
 
 ### Tier 0
 * attacks from a Medium range
@@ -215,10 +215,10 @@ Further increased Block Chance, also counterattacks when blocking
 ![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/bomb.png) 
 
 base stats:
-	Attack speed: instant
-	Dmg: 50
-	HP: 10
-	Def: 10
+* Attack speed: instant
+* Dmg: 50
+* HP: 10
+* Def: 10
 
 cooldown: 90 seconds
 
@@ -264,10 +264,10 @@ Or any upgrade not yet taken from tier 1
 ![Mage Golem](https://github.com/mansinh/Nalbina/blob/main/mage.png)
 
 base stats:
-Attack speed: 1 per 1,5 seconds
-Dmg: 5
-HP: 50
-Def: 30
+* Attack speed: 1 per 1.5 seconds
+* Dmg: 5
+* HP: 50
+* Def: 30
 
 ### Tier 0
 
