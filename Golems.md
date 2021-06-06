@@ -9,33 +9,31 @@ levels up by defeating enemies and or picking up items scattered in the world.
 	
 ### Common Upgrade:
 
-Revive Cooldown
+* Revive Cooldown
 
-Health
+* Health
 
-Scraps Drop Rate
+* Scraps Drop Rate
 
-Movement Speed	
+* Movement Speed	
 
 		
 ### Uncommon Upgrade:
 
-Regeneration		(has a max)
+* Regeneration		(has a max)
 
-Revive circle Size	(has a max)
+* Revive circle Size	(has a max)
 
-Unit Maximum		(has a max)
+* Unit Maximum		(has a max)
 
-Leftover Corpse	(has a max)
+* Leftover Corpse	(has a max)
 
 
-## Skills: (new skill at each 5th lv-up)
+### Skills: (new skill at each 5th lv-up)
 	
-### Leftover Spoils:
-Chance to gain double the scraps when killing enemies inside Field of Influence
+* Leftover Spoils: Chance to gain double the scraps when killing enemies inside Field of Influence
 
-### From nothing:
-Upgrade a tier 1 golem (no merge required)
+* From nothing: Upgrade a tier 1 golem (no merge required)
 
 ***
 ***
@@ -53,17 +51,18 @@ Def: 20
 Periodically shoots a projectile at an enemy, low health and def
 
 ### Tier 1 - first merge
-Pierce:
-Bullets now Pierce one unit.
-Quickfire:
-Attacks faster
-(3 base per 1,5 seconds)
 
-Spread fire:
+* Pierce: 
+Bullets now Pierce one unit.
+
+* Quickfire: 
+Attacks faster (3 base per 1,5 seconds)
+
+* Spread fire:
 Keeps Attack speed but increases projectile count
 (3 per 1,5 seconds, spread 10 + / -)
 
-Bullets per cycle stays the same whichever you go for.
+* Bullets per cycle stays the same whichever you go for.
 however both decrease bullet dmg by 10 - 20%
 
 ### Tier 2 - second merge
