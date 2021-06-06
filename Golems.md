@@ -34,6 +34,7 @@ Chance to gain double the scraps when killing enemies inside Field of Influence
 ### From nothing:
 Upgrade a tier 1 golem (no merge required)
 
+***
 
 # Ranged - Wood
 ![Ranged Golem](https://github.com/mansinh/Nalbina/blob/main/ranged.png)
