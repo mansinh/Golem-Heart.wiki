@@ -174,7 +174,7 @@ HP: 40
 Def: 20
 
 ### Tier 0
-attacks from a Medium range
+* attacks from a Medium range
 
 ### Tier 1
 * TWO HANDED:
