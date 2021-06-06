@@ -35,6 +35,7 @@ Chance to gain double the scraps when killing enemies inside Field of Influence
 Upgrade a tier 1 golem (no merge required)
 
 ***
+***
 
 # Ranged - Wood
 ![Ranged Golem](https://github.com/mansinh/Nalbina/blob/main/ranged.png)
@@ -88,6 +89,9 @@ Fires one Wide projectile which pieces all units but becomes Weaker as it travel
 
 Or any upgrade not yet taken from tier 1 or 2
 
+***
+***
+
 # Defender - Stone
 ![Defender Golem](https://github.com/mansinh/Nalbina/blob/main/defender.png)
 
@@ -118,7 +122,7 @@ If ‘Wide as a Mountain’:
 
 Chunky
 Further increased Health and Def
-(base hP + 60, base def + 15)
+(base HP + 60, base def + 15)
 
 if ‘Trembling Weight’:
 Lasting Impression
@@ -158,7 +162,8 @@ Dmg: 5
 HP: 50
 Def: 30
 
-
+***
+***
 
 # Melee - Clay
 ![Melee Golem](https://github.com/mansinh/Nalbina/blob/main/melee.png)
@@ -175,9 +180,7 @@ attacks from a Medium range
 ### Tier 1
 TWO HANDED:
 Gains another arm
-(attack speed = 1 every 0.75 seconds, dmg +1)
-
-	
+(attack speed = 1 every 0.75 seconds, dmg +1)	
 
 ### Shielded
 Gains a shield to block dmg
@@ -192,20 +195,21 @@ Gains another arm
 if ‘Shielded’:
 Reflected:
 reflects 50% of incoming dmg if blocked
-(def +5 , hp + 10, blockchance +15%)
+(def +5 , HP + 10, block chance +15%)
 
 ### Tier 3
 if ‘Need another arm?’:
 Seraphim:
 Gains another arm, increased attack range
-(attack speed = 1 evey 0.2 s, dmg + 2)
+(attack speed = 1 every 0.2 s, dmg + 2)
 
 if ‘Reflected’:
 Turtle formation
 Further increased Block Chance, also counterattacks when blocking
-(def + 10, dmg +4, Blockchance + 20)
+(def + 10, dmg +4, Block chance + 20)
 	
-
+***
+***
 
 # Bomb - Lava
 ![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/bomb.png) 
@@ -254,6 +258,8 @@ Or any upgrade not yet taken from tier 1
 ### Tier 3 - Final merge:
 Any upgrade not yet taken from tier 1 or 2
 
+***
+***
 
 # Mage - Metal
 ![Mage Golem](https://github.com/mansinh/Nalbina/blob/main/mage.png)
