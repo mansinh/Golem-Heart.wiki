@@ -60,31 +60,30 @@ Attacks faster (3 base per 1,5 seconds)
 
 * Spread fire:
 Keeps Attack speed but increases projectile count
-(3 per 1,5 seconds, spread 10 + / -)
-
-* Bullets per cycle stays the same whichever you go for.
+(3 per 1,5 seconds, spread 10 + / -). Bullets per cycle stays the same whichever you go for.
 however both decrease bullet dmg by 10 - 20%
 
 ### Tier 2 - second merge
-If ‘Quickfire’:
+
+* If ‘Quickfire’->
 Rapid Fire:
 Further increased Attack Speed
 (3 base per 1 second)
 
-if ‘Spread fire’:
+* if ‘Spread fire’->
 Salvo:
 Shoots two Sets of projectiles, and projectile + 2
 (5 projectiles and then offsets the next projectile by 5 degree)
 Or any upgrade not yet taken from tier 1
 
 ### Tier 3 - Final Merge
-if -‘Quickfire’ AND ‘Pierce’- or ‘Rapid fire’:
-Channeled Light:
+* if -‘Quickfire’ AND ‘Pierce’- or ‘Rapid fire’:
+Channeled Light ->
 Periodically Fires a laser which pierces all units
 (1 per base modified fire rate)
 (will probably be quite weak without Dmg tuning)
 
-if -‘Spread’ AND ‘Pierce’- or ‘Salvo’:
+* if -‘Spread’ AND ‘Pierce’- or ‘Salvo’->
 Arc of Light:
 Fires one Wide projectile which pieces all units but becomes Weaker as it travels.
 (1 per base modified fire rate)
