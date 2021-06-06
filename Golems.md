@@ -48,7 +48,7 @@ HP: 20
 Def: 20
 
 ### Tier 0
-Periodically shoots a projectile at an enemy, low health and def
+* Periodically shoots a projectile at an enemy, low health and def
 
 ### Tier 1 - first merge
 
@@ -103,29 +103,31 @@ HP: 70
 Def: 20
 
 ### Tier 0
-has a lot of health and defense, however can only attack enemies on contact
+* has a lot of health and defense, however can only attack enemies on contact
 
 ### Tier 1 - first merge
-Wide as a Mountain:
+* Wide as a Mountain:
 Size + 1, health and def increased
 (base HP + 50, base def + 15)
 
-Trembling weight:
+* Trembling weight:
 
 Attack range slightly increased, now knockbacks enemies.
 (base dmg + 2)
 
-Regrowth:
+* Regrowth:
 Slowly regenerates health
 (0.3 per second)
 Tier 2 - second merge
 If ‘Wide as a Mountain’:
 
-Chunky
+### Tier 2 - Second Merge 
+
+* Chunky
 Further increased Health and Def
 (base HP + 60, base def + 15)
 
-if ‘Trembling Weight’:
+* if ‘Trembling Weight’->
 Lasting Impression
 
 increased Knockback, briefly stuns enemies
@@ -134,34 +136,30 @@ increased Knockback, briefly stuns enemies
 Or any upgrade not yet taken from tier 1
 
 ### Tier 3 - Final Merge
-if ‘Wide as a Mountain’ and ‘Regrowth’:
+* if ‘Wide as a Mountain’ and ‘Regrowth’->
 Grove:
 Gains a small AOE which slowly heals allies
 (0.4 per second)
-if ‘Chunky’:
+
+* if ‘Chunky’->
 Massive:
 Size + 2, further increases health and def
 (HP + 60, def + 10)
 
-if -‘Trembling Weight’ AND ‘Wide as a Mountain’- or ‘Lasting Impression’:
+* if -‘Trembling Weight’ AND ‘Wide as a Mountain’- or ‘Lasting Impression’->
 Earthquake:
 When attacking an enemy, creates a small shockwave which can hit multiple enemies
 (shockwave Width depends on Unit size)
 (base dmg + 3)
 
-if ‘Trembling weight’ AND ‘regrowth’
-Thirsty Rock:
+* if ‘Trembling weight’ AND ‘regrowth’
+Thirsty Rock->
 Regenerates a fixed amount of Health when hitting enemies
 (5 per enemy hit)
 
 Or any upgrade not yet taken from tier 1 or 2
 AOE Range (Mage) - Metal
 
-base stats:
-Attack speed: 1 per 1,5 seconds
-Dmg: 5
-HP: 50
-Def: 30
 
 ***
 ***
@@ -179,32 +177,33 @@ Def: 20
 attacks from a Medium range
 
 ### Tier 1
-TWO HANDED:
+* TWO HANDED:
 Gains another arm
 (attack speed = 1 every 0.75 seconds, dmg +1)	
 
-### Shielded
+* Shielded
 Gains a shield to block dmg
 (15% to block incoming dmg, def +5, hp +10)
 	
 ### Tier 2
-if ‘Two Handed’:
+* if ‘Two Handed’->
 Need another arm?:
 Gains another arm
 (attack speed = 1 every 0.5 seconds, dmg +1)
 
-if ‘Shielded’:
+* if ‘Shielded’->
 Reflected:
 reflects 50% of incoming dmg if blocked
 (def +5 , HP + 10, block chance +15%)
 
 ### Tier 3
-if ‘Need another arm?’:
+
+* if ‘Need another arm?' ->
 Seraphim:
 Gains another arm, increased attack range
 (attack speed = 1 every 0.2 s, dmg + 2)
 
-if ‘Reflected’:
+* if ‘Reflected’ ->
 Turtle formation
 Further increased Block Chance, also counterattacks when blocking
 (def + 10, dmg +4, Block chance + 20)
@@ -215,8 +214,6 @@ Further increased Block Chance, also counterattacks when blocking
 # Bomb - Lava
 ![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/bomb.png) 
 
-Grows a shell of lava and rock over time. Attacks by charging into enemy formations and casting off its shell in an explosion that does heavy damage and stun to surrounding enemies. 
-
 base stats:
 	Attack speed: instant
 	Dmg: 50
@@ -226,38 +223,39 @@ base stats:
 cooldown: 90 seconds
 
 ### Tier 0
-Does not attack when on cooldown. When not on cooldown, seeks nearby enemy and Explodes, dealing massive damage but resetting cooldown.
+* Does not attack when on cooldown. When not on cooldown, seeks nearby enemy and Explodes, dealing massive damage but resetting cooldown.
 
 ### Tier 1 - first merge 
-Quick assembly:
-Smaller cooldown but smaller Aoe and dmg
-(-30% aoe, -15dmg, cooldown = 60)
+* Quick assembly:
+Smaller cooldown but smaller AOE and dmg
+(-30% AOE, -15dmg, cooldown = 60)
 	
-Leftover puddle:
+* Leftover puddle:
 Leaves a small dmg over time area
 (dmg per second, 20% of original dmg per second)
 
-Impact:
+* Impact:
 Adds a heavy Heavy knockback
 
 ### Tier 2 - second merge
-if Quick assembly:
+
+* if Quick assembly ->
 Leftover Scraps:
 Reduces cooldown for every enemy killed by minion
 (5% decreased)
 
-if Leftover puddle:
+* if Leftover puddle ->
 Oozing Liquid:
 Enemies also leave a small puddle
 
-		
-if Impact:
+* if Impact ->
 Singularity:
 becomes invulnerable, sucks every enemy in range towards it before exploding
 Or any upgrade not yet taken from tier 1
 
 ### Tier 3 - Final merge:
-Any upgrade not yet taken from tier 1 or 2
+
+* Any upgrade not yet taken from tier 1 or 2
 
 ***
 ***
@@ -272,35 +270,37 @@ HP: 50
 Def: 30
 
 ### Tier 0
-Does not attack, however only requires 2 for first merge
+
+* Does not attack, however only requires 2 for first merge
 
 ### Tier 1 - first merge
 
-Shocking:
+* Shocking:
 gains attack-range of Ranged units.
 on hitting the enemy, projectile chains to nearby enemies. 
 does that 7 amount of times.
 			
-Energy Field:
+* Energy Field:
 gains an AOE around the unit that periodically deals damage to Enemy units inside it
 
-Projector:
+* Projector:
 Creates an Area around itself. Each allied unit inside gains a separate shield which blocks one attack.
 (the all shields are being renewed every 90 seconds)
 
 
 ### Tier 2 - second merge
-if Shocking:
+
+* if Shocking ->
 Aftershock:
 Increases Amount of chains and chains have a 20% chance to split and hit two targets.
 (chains + 3)
 
-if Energy Field:
+* if Energy Field ->
 Field of Influence:
 Greatly increased AOE and Shortens the Period in between damage
 (base attack speed = 1 per 1 second)
 
-if Projector:
+* if Projector ->
 Force Field:
 Cooldown of the Shield Renew decreased to 60 seconds.
 
