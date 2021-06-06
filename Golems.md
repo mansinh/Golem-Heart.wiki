@@ -42,10 +42,10 @@ levels up by defeating enemies and or picking up items scattered in the world.
 ![Ranged Golem](https://github.com/mansinh/Nalbina/blob/main/ranged.png)
 
 base stats:
-Attack speed: 1 per 1.5 seconds
-Dmg: 3
-HP: 20
-Def: 20
+Attack speed: 1 per 1.5 seconds 
+Dmg: 3 
+HP: 20 
+Def: 20 
 
 ### Tier 0
 * Periodically shoots a projectile at an enemy, low health and def
