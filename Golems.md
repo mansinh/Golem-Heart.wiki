@@ -28,8 +28,11 @@ Leftover Corpse	(has a max)
 
 ## Skills: (new skill at each 5th lv-up)
 	
-## Leftover Spoils:
+### Leftover Spoils:
 Chance to gain double the scraps when killing enemies inside Field of Influence
+
+### From nothing:
+Upgrade a tier 1 golem (no merge required)
 
 
 # Ranged - Wood
@@ -158,6 +161,48 @@ Def: 30
 
 # Melee - Clay
 ![Melee Golem](https://github.com/mansinh/Nalbina/blob/main/melee.png)
+base stats:
+		Attack speed: 1 per 1,5 seconds
+		Dmg: 3
+		HP: 40
+		Def: 20
+
+Tier 0
+	attacks from a Medium range
+
+Tier 1
+	TWO HANDED:
+		Gains another arm
+		(attack speed = 1 every 0.75 seconds, dmg +1)
+
+	
+
+Shielded
+		Gains a shield to block dmg
+		(15% to block incoming dmg, def +5, hp +10)
+	
+Tier 2
+if ‘Two Handed’:
+	Need another arm?:
+		Gains another arm
+		(attack speed = 1 every 0.5 seconds, dmg +1)
+
+if ‘Shielded’:
+	Reflected:
+		reflects 50% of incoming dmg if blocked
+		(def +5 , hp + 10, blockchance +15%)
+
+Tier 3
+if ‘Need another arm?’:
+	Seraphim:
+		Gains another arm, increased attack range
+		(attack speed = 1 evey 0.2 s, dmg + 2)
+if ‘Reflected’:
+Turtle formation
+	Further increased Block Chance, also counterattacks when blocking
+	(def + 10, dmg +4, Blockchance + 20)
+	
+
 
 # Bomb - Lava
 ![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/bomb.png) 
