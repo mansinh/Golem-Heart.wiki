@@ -161,46 +161,48 @@ Def: 30
 
 # Melee - Clay
 ![Melee Golem](https://github.com/mansinh/Nalbina/blob/main/melee.png)
+
 base stats:
-		Attack speed: 1 per 1,5 seconds
-		Dmg: 3
-		HP: 40
-		Def: 20
+Attack speed: 1 per 1,5 seconds
+Dmg: 3
+HP: 40
+Def: 20
 
-Tier 0
-	attacks from a Medium range
+### Tier 0
+attacks from a Medium range
 
-Tier 1
-	TWO HANDED:
-		Gains another arm
-		(attack speed = 1 every 0.75 seconds, dmg +1)
+### Tier 1
+TWO HANDED:
+Gains another arm
+(attack speed = 1 every 0.75 seconds, dmg +1)
 
 	
 
-Shielded
-		Gains a shield to block dmg
-		(15% to block incoming dmg, def +5, hp +10)
+### Shielded
+Gains a shield to block dmg
+(15% to block incoming dmg, def +5, hp +10)
 	
-Tier 2
+### Tier 2
 if ‘Two Handed’:
-	Need another arm?:
-		Gains another arm
-		(attack speed = 1 every 0.5 seconds, dmg +1)
+Need another arm?:
+Gains another arm
+(attack speed = 1 every 0.5 seconds, dmg +1)
 
 if ‘Shielded’:
-	Reflected:
-		reflects 50% of incoming dmg if blocked
-		(def +5 , hp + 10, blockchance +15%)
+Reflected:
+reflects 50% of incoming dmg if blocked
+(def +5 , hp + 10, blockchance +15%)
 
-Tier 3
+### Tier 3
 if ‘Need another arm?’:
-	Seraphim:
-		Gains another arm, increased attack range
-		(attack speed = 1 evey 0.2 s, dmg + 2)
+Seraphim:
+Gains another arm, increased attack range
+(attack speed = 1 evey 0.2 s, dmg + 2)
+
 if ‘Reflected’:
 Turtle formation
-	Further increased Block Chance, also counterattacks when blocking
-	(def + 10, dmg +4, Blockchance + 20)
+Further increased Block Chance, also counterattacks when blocking
+(def + 10, dmg +4, Blockchance + 20)
 	
 
 
@@ -208,7 +210,49 @@ Turtle formation
 ![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/bomb.png) 
 
 Grows a shell of lava and rock over time. Attacks by charging into enemy formations and casting off its shell in an explosion that does heavy damage and stun to surrounding enemies. 
- 
+
+base stats:
+	Attack speed: instant
+	Dmg: 50
+	HP: 10
+	Def: 10
+
+cooldown: 90 seconds
+
+### Tier 0
+Does not attack when on cooldown. When not on cooldown, seeks nearby enemy and Explodes, dealing massive damage but resetting cooldown.
+
+### Tier 1 - first merge 
+Quick assembly:
+Smaller cooldown but smaller Aoe and dmg
+(-30% aoe, -15dmg, cooldown = 60)
+	
+Leftover puddle:
+Leaves a small dmg over time area
+(dmg per second, 20% of original dmg per second)
+
+Impact:
+Adds a heavy Heavy knockback
+
+### Tier 2 - second merge
+if Quick assembly:
+Leftover Scraps:
+Reduces cooldown for every enemy killed by minion
+(5% decreased)
+
+if Leftover puddle:
+Oozing Liquid:
+Enemies also leave a small puddle
+
+		
+if Impact:
+Singularity:
+becomes invulnerable, sucks every enemy in range towards it before exploding
+Or any upgrade not yet taken from tier 1
+
+### Tier 3 - Final merge:
+Any upgrade not yet taken from tier 1 or 2
+
 
 # Mage - Metal
 ![Mage Golem](https://github.com/mansinh/Nalbina/blob/main/mage.png)
@@ -232,6 +276,11 @@ does that 7 amount of times.
 Energy Field:
 gains an AOE around the unit that periodically deals damage to Enemy units inside it
 
+Projector:
+Creates an Area around itself. Each allied unit inside gains a separate shield which blocks one attack.
+(the all shields are being renewed every 90 seconds)
+
+
 ## Tier 2 - second merge
 if Shocking:
 Aftershock:
@@ -243,5 +292,8 @@ Field of Influence:
 Greatly increased AOE and Shortens the Period in between damage
 (base attack speed = 1 per 1 second)
 
+if Projector:
+Force Field:
+Cooldown of the Shield Renew decreased to 60 seconds.
 
-# Sentinel
+
