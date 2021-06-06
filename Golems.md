@@ -41,7 +41,7 @@ levels up by defeating enemies and or picking up items scattered in the world.
 # Ranged - Wood
 ![Ranged Golem](https://github.com/mansinh/Nalbina/blob/main/ranged.png)
 
-base stats:
+### Base stats:
 * Attack speed: 1 per 1.5 seconds 
 * Dmg: 3 
 * HP: 20 
@@ -96,7 +96,7 @@ Or any upgrade not yet taken from tier 1 or 2
 # Defender - Stone
 ![Defender Golem](https://github.com/mansinh/Nalbina/blob/main/defender.png)
 
-base stats:
+### Base stats:
 * Attack speed: (0.3 after contact) from there 1 per 2 seconds
 * Dmg: 2
 * HP: 70
@@ -167,7 +167,7 @@ AOE Range (Mage) - Metal
 # Melee - Clay
 ![Melee Golem](https://github.com/mansinh/Nalbina/blob/main/melee.png)
 
-base stats:
+### Base stats:
 * Attack speed: 1 per 1,5 seconds
 * Dmg: 3
 * HP: 40
@@ -214,7 +214,7 @@ Further increased Block Chance, also counterattacks when blocking
 # Bomb - Lava
 ![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/bomb.png) 
 
-base stats:
+### Base stats:
 * Attack speed: instant
 * Dmg: 50
 * HP: 10
@@ -263,7 +263,7 @@ Or any upgrade not yet taken from tier 1
 # Mage - Metal
 ![Mage Golem](https://github.com/mansinh/Nalbina/blob/main/mage.png)
 
-base stats:
+### Base stats:
 * Attack speed: 1 per 1.5 seconds
 * Dmg: 5
 * HP: 50
