@@ -2,7 +2,7 @@
 
 
 # Heart - Crystal
-![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/heart_front.png) 
+![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/heart.png) 
 
 levels up by defeating enemies and or picking up items scattered in the world.
 	can choose one of 3-4 after every lv up.
