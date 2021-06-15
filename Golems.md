@@ -304,7 +304,7 @@ Greatly increased AOE and Shortens the Period in between damage
 Force Field:
 Cooldown of the Shield Renew decreased to 60 seconds.
 
-# Enemy Queen
+# Necromancer
 ![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/EnemyQueen.png) 
 
 An enemy commander that can revive corpses (spawn enemies) to replenish its own army, heal enemy units and keep them in formation. 
