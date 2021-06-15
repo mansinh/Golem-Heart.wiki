@@ -1,4 +1,4 @@
-![gameplay mockup](https://github.com/mansinh/Nalbina/blob/main/title.png)
+![gameplay mockup](https://github.com/mansinh/Nalbina/blob/main/heart_front.png)
 ***
 # **Summary**
 
