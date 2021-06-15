@@ -306,3 +306,5 @@ Cooldown of the Shield Renew decreased to 60 seconds.
 
 # Enemy Queen
 ![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/EnemyQueen.png) 
+
+An enemy commander that can revive corpses to replenish its army, heal enemy units and keep them in formation
