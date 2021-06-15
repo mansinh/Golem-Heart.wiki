@@ -26,5 +26,12 @@
 * Made a mock screen shot for gameplay including environments and player units to see how the concept art comes together and concept art for the main title
 
 ## Week 2
+
+* Imported models into the project from Maya
+* Implemented materials for the unit models
+* Implemented basic animation for attacks
+* Implemented skills for tier upgrades for ranged, melee, defender and bomb units
+* Unfortunately the above took more time than planned and little progress was made with formation and enemy features
+
 ## Week 3
 ## Week 4
