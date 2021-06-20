@@ -34,16 +34,16 @@ Intact fallen golems can be repaired and converted to your side with your repair
 
 ### Golem Formation
 
-Converted golems can be arranged in a grid based formation within command range. There is limited space available within the your command area and the player will need to consider which golems to keep. Where to put them in the formation will affect your defensive and offensive capabilities. Enemies also arrange themselves in formation and you will have to adapt your formation to counter theirs.
+Converted golems can be arranged in a formation within command range. There is limited space available within the your command area and the player will need to consider which golems to keep. Where to put them in the formation will affect your defensive and offensive capabilities. Enemies also arrange themselves in formation and you will have to adapt your formation to counter theirs.
 
 
 ### Golem Types
 
-* Ranged (Wood): automatically shoots light projectiles at the closest enemy within range with a rapid fire rate. Has low defense.
+* Ranged (Wood): automatically shoots light projectiles at the closest enemy within range with a rapid fire rate. Has low defence.
 
 * Melee (Clay): basic melee units with average stats. Bypasses energy shields. 
 
-* Defender (Stone): slow melee units with very high defense and health. 
+* Defender (Stone): slow melee units with very high defence and health. 
 
 * Mage (Metal): versatile mid-long ranged units that deal electrical/energy area of effect attacks or energy shields
 
