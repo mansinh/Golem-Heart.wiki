@@ -28,13 +28,6 @@ levels up by defeating enemies and or picking up items scattered in the world.
 
 * Leftover Corpse	(has a max)
 
-
-### Skills: (new skill at each 5th lv-up)
-	
-* Leftover Spoils: Chance to gain double the scraps when killing enemies inside Field of Influence
-
-* From nothing: Upgrade a tier 1 golem (no merge required)
-
 ***
 ***
 
@@ -78,7 +71,7 @@ Or any upgrade not yet taken from tier 1
 
 ### Tier 3 - Final Merge
 * if -‘Quickfire’ AND ‘Pierce’- or ‘Rapid fire’:
-Channeled Light ->
+Channelled Light ->
 Periodically Fires a laser which pierces all units
 (1 per base modified fire rate)
 (will probably be quite weak without Dmg tuning)
@@ -103,7 +96,7 @@ Or any upgrade not yet taken from tier 1 or 2
 * Def: 20
 
 ### Tier 0
-* has a lot of health and defense, however can only attack enemies on contact
+* has a lot of health and defence, however can only attack enemies on contact
 
 ### Tier 1 - first merge
 * Wide as a Mountain:
@@ -183,7 +176,7 @@ Gains another arm
 
 * Shielded
 Gains a shield to block dmg
-(15% to block incoming dmg, def +5, hp +10)
+(15% to block incoming dmg, def +5, HP +10)
 	
 ### Tier 2
 * if ‘Two Handed’->
@@ -260,7 +253,7 @@ Or any upgrade not yet taken from tier 1
 ***
 ***
 
-# Mage - Metal
+# Mage - Metal (Removed due to time constraints)
 ![Mage Golem](https://github.com/mansinh/Nalbina/blob/main/mage.png)
 
 ### Base stats:
