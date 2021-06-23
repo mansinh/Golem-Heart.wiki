@@ -2,7 +2,7 @@
 ***
 # **Summary**
 
-Golem Battle is a mobile survival bullet hell shooter where you are a crystal heart golem that can repair, convert and command other golems. Defeat swarms of enemy golems and turn them into your army. The setting is a desolate battlefield in a world ravaged by an ancient magitek war.
+Golem Battle is a survival bullet hell shooter where you are a crystal heart golem that can repair, convert and command other golems. Defeat swarms of enemy golems and turn them into your army. The setting is a desolate battlefield in a world ravaged by an ancient magitek war.
 
 ## Gameplay Inspiration
 
@@ -34,7 +34,7 @@ Intact fallen golems can be repaired and converted to your side with your repair
 
 ### Golem Formation
 
-Converted golems can be arranged in a formation within command range. There is limited space available within the your command area and the player will need to consider which golems to keep. Where to put them in the formation will affect your defensive and offensive capabilities. Enemies also arrange themselves in formation and you will have to adapt your formation to counter theirs.
+Converted golems can be arranged in a formation within command range. There is limited space available within the your command area and the player will need to consider which golems to keep. Where to put them in the formation will affect your defensive and offensive capabilities. You may also command them to defend a position outside the control range. Enemies can also arrange themselves in a group formation with a healer at the center. 
 
 
 ### Golem Types
@@ -44,8 +44,6 @@ Converted golems can be arranged in a formation within command range. There is l
 * Melee (Clay): basic melee units with average stats. Bypasses energy shields. 
 
 * Defender (Stone): slow melee units with very high defence and health. 
-
-* Mage (Metal): versatile mid-long ranged units that deal electrical/energy area of effect attacks or energy shields
 
 * Bomb (Lava): units that charge into enemy formations and blow themselves up
 
