@@ -1,11 +1,9 @@
 ***
-
+A Golem may be upgraded by merging with other units of the same type or by using up golem cores dropped by defeated enemies. Merging will grant a golem a new skill and maybe some stat boost. Golem cores can be used to strengthen a chosen stat
 
 # Heart - Crystal
 ![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/heart.png) 
 
-levels up by defeating enemies and or picking up items scattered in the world.
-	can choose one of 3-4 after every lv up.
 	
 ### Common Upgrade:
 
