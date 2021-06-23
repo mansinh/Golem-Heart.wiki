@@ -59,4 +59,5 @@
 * Made it so when an enemy unit is destroyed it has a chance of leaving either an intact corpse or a core/scrap. Cores/scraps can be used to upgrade individual stats in the Unit Menu
 * Added invisible walls to keep the player from moving off the level
 * Various bug fixes such as the defenders body mesh disappearing instead of increasing in size when levelling up/merged, units sometimes flying off the screen on collision with other units etc.
+* We ended up about a week behind schedule due to feature creep and Github issues so we didn't have much time to play test the game or implement much sound effects
 
