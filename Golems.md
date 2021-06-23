@@ -300,4 +300,4 @@ Cooldown of the Shield Renew decreased to 60 seconds.
 # Queen
 ![Heart Golem](https://github.com/mansinh/Nalbina/blob/main/EnemyQueen.png) 
 
-An enemy commander that can heal enemy units and keep them in a formation around it. 
+An enemy commander that can heal enemy units and keep them in a formation around it. Has a higher chance of spawning at the end of a wave.
