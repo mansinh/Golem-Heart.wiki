@@ -165,7 +165,7 @@ AOE Range (Mage) - Metal
 * Def: 20
 
 ### Tier 0
-* attacks from a Medium range
+* attacks quickly from a Medium range
 
 ### Tier 1
 * TWO HANDED:
@@ -214,7 +214,7 @@ Further increased Block Chance, also counterattacks when blocking
 cooldown: 90 seconds
 
 ### Tier 0
-* Does not attack when on cooldown. When not on cooldown, seeks nearby enemy and Explodes, dealing massive damage but resetting cooldown.
+* Does not attack when on cooldown. When not on cooldown, seeks nearby enemy/commanded to a position and Explodes, dealing massive damage but resetting the cooldown.
 
 ### Tier 1 - first merge 
 * Quick assembly:
