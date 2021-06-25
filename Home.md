@@ -56,3 +56,8 @@ Collect scraps of fallen golems and use them to augment the stats of you own gol
 
 Merge golems of the same type together to form stronger golems with special skills
 
+## Screenshots
+
+## Video
+
+https://drive.google.com/file/d/1ZAOVzIxepFIlMtPh_mLwV0U-ewc9Mb5B/view?usp=sharing
