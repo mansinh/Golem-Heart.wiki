@@ -5,7 +5,6 @@
 * Main Title
 * Buttons
 * Health Bar
-* Touchscreen Joystick for movement and direction
 * Timer to show current playtime
 
 ## 3D Assets and Effects
@@ -31,24 +30,18 @@
 
 * Light projectile 
 * Heavy projectile
-* Electrical Arc
 * Beam
 
 * Ground
 * Rocks
-* Foliage
 * Explosion
 * Repair spell
 
 ## Sounds
 
 * shooter fire sound
-* mage fire sound
 * soldier attack sound
-* Energy shield hit sound
 * Explosion sound
-* Button selected sound
-* Electric sound
 
 
 ***
