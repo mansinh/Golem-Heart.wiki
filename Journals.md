@@ -66,5 +66,5 @@
 * Various bug fixes such as the defenders body mesh disappearing instead of increasing in size when levelling up/merged (set scale typo), units sometimes flying off the screen on collision with other units (needed to set collision with other pawns to overlap), the queen being invisible to the players units/attacks (forgot to add the "enemy" tag) etc.
 * Added some material effects to the logo in the main menu
 * Did some last minute cleaning up of the UI, including adding portraits of selected units
-* We ended up about a week behind schedule due to feature creep and Github issues so we didn't have much time to play test the game or implement much sound effects
+* We ended up about a week behind schedule due to feature creep and Github issues so we didn't have much time to play test the game or implement many sound effects
 
