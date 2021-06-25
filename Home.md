@@ -1,4 +1,4 @@
-![gameplay mockup](https://github.com/mansinh/Nalbina/blob/main/heart_front.png)
+![gameplay mockup](https://github.com/mansinh/Nalbina/blob/main/Logo.png)
 ***
 # **Summary**
 
@@ -57,6 +57,10 @@ Collect scraps of fallen golems and use them to augment the stats of you own gol
 Merge golems of the same type together to form stronger golems with special skills
 
 ## Screenshots
+
+(https://github.com/mansinh/Nalbina/blob/main/MainMenu.png)
+(https://github.com/mansinh/Nalbina/blob/main/UnitInfo.png)
+(https://github.com/mansinh/Nalbina/blob/main/Surrounded.png)
 
 ## Video
 
