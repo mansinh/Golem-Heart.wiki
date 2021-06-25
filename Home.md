@@ -58,9 +58,9 @@ Merge golems of the same type together to form stronger golems with special skil
 
 ## Screenshots
 
-(https://github.com/mansinh/Nalbina/blob/main/MainMenu.png)
-(https://github.com/mansinh/Nalbina/blob/main/UnitInfo.png)
-(https://github.com/mansinh/Nalbina/blob/main/Surrounded.png)
+![Main Menu](https://github.com/mansinh/Nalbina/blob/main/MainMenu.png)
+![Unit Info](https://github.com/mansinh/Nalbina/blob/main/UnitInfo.png)
+![Surrounded](https://github.com/mansinh/Nalbina/blob/main/Surrounded.png)
 
 ## Video
 
