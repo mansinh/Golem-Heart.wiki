@@ -4,6 +4,16 @@
 
 Golem Battle is a survival bullet hell shooter where you are a crystal heart golem that can repair, convert and command other golems. Defeat swarms of enemy golems and turn them into your army. The setting is a desolate battlefield in a world ravaged by an ancient magitek war.
 
+## Screenshots
+
+![Main Menu](https://github.com/mansinh/Nalbina/blob/main/MainMenu.png)
+![Unit Info](https://github.com/mansinh/Nalbina/blob/main/UnitInfo.png)
+![Surrounded](https://github.com/mansinh/Nalbina/blob/main/Surrounded.png)
+
+## Video
+
+https://drive.google.com/file/d/1ZAOVzIxepFIlMtPh_mLwV0U-ewc9Mb5B/view?usp=sharing
+
 ## Gameplay Inspiration
 
 ### Right Click to Necromance
@@ -56,12 +66,3 @@ Collect scraps of fallen golems and use them to augment the stats of you own gol
 
 Merge golems of the same type together to form stronger golems with special skills
 
-## Screenshots
-
-![Main Menu](https://github.com/mansinh/Nalbina/blob/main/MainMenu.png)
-![Unit Info](https://github.com/mansinh/Nalbina/blob/main/UnitInfo.png)
-![Surrounded](https://github.com/mansinh/Nalbina/blob/main/Surrounded.png)
-
-## Video
-
-https://drive.google.com/file/d/1ZAOVzIxepFIlMtPh_mLwV0U-ewc9Mb5B/view?usp=sharing
